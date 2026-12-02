@@ -1,15 +1,19 @@
 ---
-aliases: [Auri]
+aliases:
+  - Auri
 coverUrl: https://cdn.shopify.com/s/files/1/0792/7614/7003/files/Earphones_with_audio_cable_202608061448.jpeg_202608061450_1000b250-0cc7-48a7-b7ae-3375bf3cd004.png?v=1787845112
 createdAt: 2026-11-23T00:00:00Z
 icon: 🎧
 lastEditedByAI: 2026-11-23T00:00:00Z
-oneliner: "Kuba's wired USB-C in-ear with the DAC and EQ built into the plug"
+oneliner: Kuba's wired USB-C in-ear with the DAC and EQ built into the plug
 personalRating: 9
 state:
   - owned
   - actively-used
-tags: [topic/music/gear/headphones, type/equipment/headphones, meta/ai-assisted]
+tags:
+  - topic/music/gear/headphones
+  - type/equipment/headphones
+  - meta/ai-assisted
 type:
   - in-ear
   - dynamic-driver
