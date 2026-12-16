@@ -14,6 +14,13 @@
       <description><![CDATA[<p>Handbuilt analog tremolo kit from DIY Music Gear, based on the EA 68 circuit Rated 5/10.</p>]]></description>
     </item>
     <item>
+      <title>Project: blog.lsantos.dev updated</title>
+      <link>https://lsantos.dev/projects</link>
+      <guid isPermaLink="false">project:blog.lsantos.dev:ee0d198307e9ed0a73d7ab436b4d1fb72caa2f86</guid>
+      <pubDate>Fri, 13 Nov 2026 22:22:50 GMT</pubDate>
+      <description><![CDATA[<p>My personal tech blog, maintained since 2015 (active) <a href="https://blog.lsantos.dev">https://blog.lsantos.dev</a></p>]]></description>
+    </item>
+    <item>
       <title>Project: my-notes updated</title>
       <link>https://lsantos.dev/projects</link>
       <guid isPermaLink="false">project:my-notes:ee0d198307e9ed0a73d7ab436b4d1fb72caa2f86</guid>
@@ -33,13 +40,6 @@
       <guid isPermaLink="false">project:proton-drive-linux-fs:ee0d198307e9ed0a73d7ab436b4d1fb72caa2f86</guid>
       <pubDate>Fri, 13 Nov 2026 22:22:50 GMT</pubDate>
       <description><![CDATA[<p>FUSE virtual filesystem for Proton Drive on Linux (done) <a href="https://github.com/khaosdoctor/proton-drive-linux-fs">https://github.com/khaosdoctor/proton-drive-linux-fs</a></p>]]></description>
-    </item>
-    <item>
-      <title>Project: blog.lsantos.dev updated</title>
-      <link>https://lsantos.dev/projects</link>
-      <guid isPermaLink="false">project:blog.lsantos.dev:9058f11fbad4dabfbd09f6d37f04d5c18b01a987</guid>
-      <pubDate>Thu, 15 Oct 2026 01:26:23 GMT</pubDate>
-      <description><![CDATA[<p>My personal tech blog, maintained since 2015 (active) <a href="https://blog.lsantos.dev">https://blog.lsantos.dev</a></p>]]></description>
     </item>
     <item>
       <title>Project: blog.lsantos.dev updated</title>
